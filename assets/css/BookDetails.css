@@ -1,0 +1,168 @@
+.book-details-container {
+	display: grid;
+	grid-template-columns: auto 1fr;
+
+	max-width: 900px;
+	border: 1px solid black;
+	border-radius: 5px;
+	margin: 0.5rem auto 0;
+
+	overflow: hidden;
+}
+
+.book-details-title {
+	grid-column: 1/3;
+	background-color: #222;
+	padding: 0.5rem;
+
+	color: white;
+	font-size: 1.5rem;
+	font-weight: 900;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.book-details-subtitle {
+	grid-column: 1/3;
+
+	padding: 0.5rem;
+	background-color: #444;
+
+	color: white;
+	font-size: 1.2rem;
+	text-align: center;
+}
+
+.book-details-subtitle::first-letter {
+	text-transform: uppercase;
+}
+
+.book-thumbnail-container {
+	position: relative;
+	overflow: hidden;
+}
+
+.book-details-on-sale {
+	position: absolute;
+	top: 40px;
+	left: -90px;
+
+	width: 300px;
+
+	padding: 0.5rem;
+	background-color: white;
+	border: 2px solid black;
+
+	color: green;
+	font-size: 1.2rem;
+	text-align: center;
+
+	transform: rotate(-45deg);
+}
+
+.book-thumbnail-container img {
+	display: block;
+}
+
+.book-details-info {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+}
+
+.book-details-info-row {
+	padding: 0 0.5rem;
+	text-align: justify;
+}
+
+.book-details-info-row:nth-child(odd) {
+	background-color: #ddd;
+}
+
+.book-details-info-title {
+	padding-inline-end: 0.5rem;
+
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.book-details-info-title::first-letter {
+	text-transform: uppercase;
+}
+
+.book-details-info-text::after {
+	content: '.';
+}
+
+.book-details-buy-container {
+	flex-direction: column;
+	flex-grow: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.buy-book-btn {
+	padding: 1rem;
+	background-color: green;
+	border: none;
+	border-radius: 5px;
+	margin-block-end: 1rem;
+
+	color: white;
+	font-size: 1.2rem;
+	font-weight: 900;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.buy-book-btn {
+	border: 2px solid black;
+}
+
+.buy-book-btn:hover::after {
+	content: '!! :)';
+}
+
+.go-back-btn {
+	padding: 0.5rem;
+	background-color: lightsalmon;
+	border: 0;
+	margin-right: 0.5rem;
+
+	cursor: pointer;
+}
+
+.go-edit-btn {
+	padding: 0.5rem;
+	background-color: lightsalmon;
+	border: 0;
+	margin-left: 0.5rem;
+
+	cursor: pointer;
+}
+
+.go-back-btn:hover::after {
+	content: ' :(';
+}
+
+.go-edit-btn:hover::after {
+	content: ' :)';
+}
+
+.green {
+	color: lightgreen;
+}
+
+.red {
+	color: orangered;
+}
+
+.on-sale {
+	position: absolute;
+	top: 0.5em;
+	right: 0.5em;
+
+	width: 80px;
+}

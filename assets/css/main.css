@@ -1,0 +1,16 @@
+@import url('./BookList.css');
+@import url('./BookDetails.css');
+@import url('./BookEdit.css');
+@import url('./BookFilter.css');
+@import url('./AppHeader.css');
+@import url('./About.css');
+@import url('./Home.css');
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	background-color: #efefef;
+	margin: 0;
+}
